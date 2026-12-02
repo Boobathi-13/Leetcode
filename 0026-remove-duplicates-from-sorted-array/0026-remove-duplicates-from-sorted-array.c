@@ -1,13 +1,12 @@
-int removeDuplicates(int* nums, int n) {
-    if(n==0) return 0;
-
-    int j = 1;
-
-    for(int i=1; i<n; i++){
-        if(nums[j-1]!=nums[i]){
-            nums[j]=nums[i];
-            j++;
+int removeDuplicates(int* nums, int numsSize) {
+    int l = 0;
+    int r = 1;
+    while(r<numsSize){
+        if(nums[l]!=nums[r]){
+            nums[l+1]=nums[r];
+            l++;
         }
+        r++;
     }
-    return j;
+    return l+1;
 }
