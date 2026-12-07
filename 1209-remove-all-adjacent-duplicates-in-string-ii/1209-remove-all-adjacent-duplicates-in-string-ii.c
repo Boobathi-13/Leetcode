@@ -7,17 +7,16 @@ char* removeDuplicates(char* s, int k) {
         if(top>=0 && s[top]==s[i]){
             val[top]++;
             if(val[top]==k){
-                val[top]=0;
                 top--;
             }
         }
         else{
             s[++top]=s[i];
-            val[top]++;
+            val[top]=1;
         }
     }
     int count=0;
-    for(int i=0; i<top+1; i++){
+    for(int i=0; i<=top; i++){
         for(int j=0; j<val[i]; j++){
             res[count++]=s[i];
         }
