@@ -3,24 +3,19 @@
  */
 int* singleNumber(int* nums, int n, int* returnSize) {
     *returnSize = 2;
-    int sum1 = 0, sum2 = 0;
-    int* nums1 = malloc(n*sizeof(int));
-    int* nums2 = malloc(n*sizeof(int));
-    int n1=0;
-    int n2=0;
+    int xor=0;
     if(n==2) return nums;
     int sum = 0;
     for(int i=0; i<n; i++){
-        sum ^= nums[i];
+        xor ^= nums[i];
     }
-    int mask = sum & (unsigned int)(~sum + 1U);
+    unsigned int mask = (unsigned int)xor & -(unsigned int)(xor);
+    int a = 0, b = 0;
     for(int i=0; i<n; i++){
-        if((nums[i]&mask)==0) nums1[n1++]=nums[i];
-        else nums2[n2++]=nums[i];
+        if((nums[i] & mask) == 0) a ^= nums[i];
+        else b ^= nums[i];
     }
-    for(int i=0; i<n1; i++) sum1 ^= nums1[i];
-    for(int i=0; i<n2; i++) sum2 ^= nums2[i];
-    nums[0]=sum1;
-    nums[1]=sum2;
-    return nums;
+    int* res = malloc(2*sizeof(int));
+    res[0]=a, res[1]=b;
+    return res;
 }
