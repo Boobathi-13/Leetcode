@@ -20,7 +20,7 @@ char* kthLargestNumber(char** nums, int n, int k) {
     for(int i=0; i<k; i++) heap[i]=nums[i];
     for(int i=k/2-1; i>=0; i--) siftDown(heap, k, i);
     for(int i=k; i<n; i++){
-        if(cmp(nums[i], heap[0])>0){
+        if(cmp(nums[i], heap[0]) > 0){
             heap[0]=nums[i];
             siftDown(heap, k, 0);
         }
