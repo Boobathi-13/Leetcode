@@ -7,9 +7,11 @@ int* arrayChange(int* nums, int n, int** operations, int m, int* operationsColSi
     for(int i=0; i<1000001; i++) arr[i] = -1;
     for(int i=0; i<n; i++) arr[nums[i]] = i;
     for(int i=0; i<m; i++){
-        arr[operations[i][1]] = arr[operations[i][0]];
-        arr[operations[i][0]] = -1;
-        nums[arr[operations[i][1]]] = operations[i][1];
+        int old_val = operations[i][0];
+        int new_val = operations[i][1];
+        arr[new_val] = arr[old_val];
+        arr[old_val] = -1;
+        nums[arr[new_val]] = new_val;
     }
     return nums;
 }
