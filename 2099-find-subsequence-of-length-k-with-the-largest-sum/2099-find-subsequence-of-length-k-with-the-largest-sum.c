@@ -25,9 +25,8 @@ int* maxSubsequence(int* nums, int n, int k, int* returnSize) {
     qsort(idx + (n-k), k, sizeof(int), cmpIndex);
 
     int* ans = malloc(k*sizeof(int));
-    int j=0;
-    for(int i=n-k; i<n; i++){
-        ans[j++] = nums[idx[i]];
+    for(int i=0; i<k; i++){
+        ans[i] = nums[idx[(n - k) + i]];
     }
     return ans;
 }
