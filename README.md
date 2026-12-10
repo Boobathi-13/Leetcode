@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1896-maximum-score-from-performing-multiplication-operations](https://github.com/Boobathi-13/Leetcode/tree/master/1896-maximum-score-from-performing-multiplication-operations) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Boobathi-13/Leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
 | [2038-nearest-exit-from-entrance-in-maze](https://github.com/Boobathi-13/Leetcode/tree/master/2038-nearest-exit-from-entrance-in-maze) |
+| [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Boobathi-13/Leetcode/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2119-minimum-number-of-operations-to-make-array-continuous](https://github.com/Boobathi-13/Leetcode/tree/master/2119-minimum-number-of-operations-to-make-array-continuous) |
 | [2135-maximum-number-of-ways-to-partition-an-array](https://github.com/Boobathi-13/Leetcode/tree/master/2135-maximum-number-of-ways-to-partition-an-array) |
 | [2160-minimum-operations-to-make-a-uni-value-grid](https://github.com/Boobathi-13/Leetcode/tree/master/2160-minimum-operations-to-make-a-uni-value-grid) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1668-find-longest-awesome-substring](https://github.com/Boobathi-13/Leetcode/tree/master/1668-find-longest-awesome-substring) |
 | [1699-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers](https://github.com/Boobathi-13/Leetcode/tree/master/1699-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers) |
 | [2053-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Boobathi-13/Leetcode/tree/master/2053-check-if-all-characters-have-equal-number-of-occurrences) |
+| [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Boobathi-13/Leetcode/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2119-minimum-number-of-operations-to-make-array-continuous](https://github.com/Boobathi-13/Leetcode/tree/master/2119-minimum-number-of-operations-to-make-array-continuous) |
 | [2135-maximum-number-of-ways-to-partition-an-array](https://github.com/Boobathi-13/Leetcode/tree/master/2135-maximum-number-of-ways-to-partition-an-array) |
 | [2241-recover-the-original-array](https://github.com/Boobathi-13/Leetcode/tree/master/2241-recover-the-original-array) |
@@ -336,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1308-smallest-string-with-swaps](https://github.com/Boobathi-13/Leetcode/tree/master/1308-smallest-string-with-swaps) |
 | [1613-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/Boobathi-13/Leetcode/tree/master/1613-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Boobathi-13/Leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+| [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Boobathi-13/Leetcode/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2160-minimum-operations-to-make-a-uni-value-grid](https://github.com/Boobathi-13/Leetcode/tree/master/2160-minimum-operations-to-make-a-uni-value-grid) |
 | [2241-recover-the-original-array](https://github.com/Boobathi-13/Leetcode/tree/master/2241-recover-the-original-array) |
 | [2334-number-of-flowers-in-full-bloom](https://github.com/Boobathi-13/Leetcode/tree/master/2334-number-of-flowers-in-full-bloom) |
@@ -353,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0480-sliding-window-median](https://github.com/Boobathi-13/Leetcode/tree/master/0480-sliding-window-median) |
 | [0948-sort-an-array](https://github.com/Boobathi-13/Leetcode/tree/master/0948-sort-an-array) |
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Boobathi-13/Leetcode/tree/master/1985-find-the-kth-largest-integer-in-the-array) |
+| [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/Boobathi-13/Leetcode/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 | [2423-minimum-deletions-to-make-array-divisible](https://github.com/Boobathi-13/Leetcode/tree/master/2423-minimum-deletions-to-make-array-divisible) |
 | [2479-meeting-rooms-iii](https://github.com/Boobathi-13/Leetcode/tree/master/2479-meeting-rooms-iii) |
 | [3332-minimum-operations-to-exceed-threshold-value-ii](https://github.com/Boobathi-13/Leetcode/tree/master/3332-minimum-operations-to-exceed-threshold-value-ii) |
