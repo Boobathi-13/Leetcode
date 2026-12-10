@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Boobathi-13/Leetcode/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/Boobathi-13/Leetcode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Boobathi-13/Leetcode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Boobathi-13/Leetcode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/Boobathi-13/Leetcode/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/Boobathi-13/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/Boobathi-13/Leetcode/tree/master/0063-unique-paths-ii) |
@@ -437,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Boobathi-13/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/Boobathi-13/Leetcode/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/Boobathi-13/Leetcode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/Boobathi-13/Leetcode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/Boobathi-13/Leetcode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Boobathi-13/Leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Boobathi-13/Leetcode/tree/master/0064-minimum-path-sum) |
@@ -806,6 +808,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/Boobathi-13/Leetcode/tree/master/0011-container-with-most-water) |
 | [0044-wildcard-matching](https://github.com/Boobathi-13/Leetcode/tree/master/0044-wildcard-matching) |
+| [0055-jump-game](https://github.com/Boobathi-13/Leetcode/tree/master/0055-jump-game) |
 | [0179-largest-number](https://github.com/Boobathi-13/Leetcode/tree/master/0179-largest-number) |
 | [0321-create-maximum-number](https://github.com/Boobathi-13/Leetcode/tree/master/0321-create-maximum-number) |
 | [0376-wiggle-subsequence](https://github.com/Boobathi-13/Leetcode/tree/master/0376-wiggle-subsequence) |
