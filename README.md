@@ -282,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0398-random-pick-index](https://github.com/Boobathi-13/Leetcode/tree/master/0398-random-pick-index) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Boobathi-13/Leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0445-add-two-numbers-ii](https://github.com/Boobathi-13/Leetcode/tree/master/0445-add-two-numbers-ii) |
+| [0458-poor-pigs](https://github.com/Boobathi-13/Leetcode/tree/master/0458-poor-pigs) |
 | [0504-base-7](https://github.com/Boobathi-13/Leetcode/tree/master/0504-base-7) |
 | [0798-transform-to-chessboard](https://github.com/Boobathi-13/Leetcode/tree/master/0798-transform-to-chessboard) |
 | [0823-split-array-with-same-average](https://github.com/Boobathi-13/Leetcode/tree/master/0823-split-array-with-same-average) |
@@ -448,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0221-maximal-square](https://github.com/Boobathi-13/Leetcode/tree/master/0221-maximal-square) |
 | [0376-wiggle-subsequence](https://github.com/Boobathi-13/Leetcode/tree/master/0376-wiggle-subsequence) |
 | [0403-frog-jump](https://github.com/Boobathi-13/Leetcode/tree/master/0403-frog-jump) |
+| [0458-poor-pigs](https://github.com/Boobathi-13/Leetcode/tree/master/0458-poor-pigs) |
 | [0474-ones-and-zeroes](https://github.com/Boobathi-13/Leetcode/tree/master/0474-ones-and-zeroes) |
 | [0516-longest-palindromic-subsequence](https://github.com/Boobathi-13/Leetcode/tree/master/0516-longest-palindromic-subsequence) |
 | [0639-decode-ways-ii](https://github.com/Boobathi-13/Leetcode/tree/master/0639-decode-ways-ii) |
@@ -1009,6 +1011,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Boobathi-13/Leetcode/tree/master/0062-unique-paths) |
+| [0458-poor-pigs](https://github.com/Boobathi-13/Leetcode/tree/master/0458-poor-pigs) |
 | [1201-ugly-number-iii](https://github.com/Boobathi-13/Leetcode/tree/master/1201-ugly-number-iii) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/Boobathi-13/Leetcode/tree/master/2324-find-triangular-sum-of-an-array) |
 ## Topological Sort
